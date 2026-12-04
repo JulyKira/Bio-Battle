@@ -35,7 +35,40 @@ body{
 .character:hover{
     transform:scale(1.05);
 }
+.board{
 
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:30px;
+}
+
+.space{
+
+    width:70px;
+
+    height:70px;
+
+    background:#2e8b57;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+    font-size:24px;
+
+    box-shadow:
+      0 0 15px #50ff7c;
+}
 </style>
 
 </head>
@@ -56,20 +89,6 @@ and become the Supreme Bio Overlord.
 
 <h2>Choose Your Character</h2>
     <div id="map">
-
-<h2>🧬 Cell Forest</h2>
-
-<div class="board">
-
-<div class="space">1</div>
-<div class="space">2</div>
-<div class="space">3</div>
-<div class="space">4</div>
-<div class="space">5</div>
-
-</div>
-
-</div>
 
 <div class="menu">
 
@@ -141,6 +160,20 @@ function selectCharacter(character){
     ).innerHTML =
     "Selected: " + character;
 }
+    
+<h2>🧬 Cell Forest</h2>
+
+<div class="board">
+
+<div class="space">1</div>
+<div class="space">2</div>
+<div class="space">3</div>
+<div class="space">4</div>
+<div class="space">5</div>
+
+</div>
+
+</div>
 
 </script>
 
