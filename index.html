@@ -2,7 +2,6 @@
 <html>
 
 <head>
-
 <style>
 
 body{
@@ -10,7 +9,9 @@ body{
     color:white;
     font-family:Arial,sans-serif;
     text-align:center;
-    h1{
+}
+
+h1{
     font-size:70px;
     color:#50ff7c;
 
@@ -35,42 +36,28 @@ body{
 .character:hover{
     transform:scale(1.05);
 }
+
 .board{
-
     display:flex;
-
     justify-content:center;
-
     gap:15px;
-
     margin-top:30px;
 }
 
 .space{
-
     width:70px;
-
     height:70px;
-
     background:#2e8b57;
-
     border-radius:50%;
-
     display:flex;
-
     justify-content:center;
-
     align-items:center;
-
     font-weight:bold;
-
     font-size:24px;
-
-    box-shadow:
-      0 0 15px #50ff7c;
+    box-shadow:0 0 15px #50ff7c;
 }
-</style>
 
+</style>
 </head>
 
 <body>
@@ -80,7 +67,8 @@ body{
 <div class="subtitle">
 Path of the Biologist
 </div>
-    <p style="max-width:700px;margin:auto;line-height:1.6;">
+
+<p style="max-width:700px;margin:auto;line-height:1.6;">
 Travel through six biological realms,
 answer 100 questions,
 defeat powerful bosses,
@@ -88,95 +76,20 @@ and become the Supreme Bio Overlord.
 </p>
 
 <h2>Choose Your Character</h2>
-    <div id="map">
 
-<div class="menu">
-
-<div
-class="character"
-onclick="selectCharacter('Scientist')">
-
+<div class="character" onclick="selectCharacter('Scientist')">
 <h2>🔬</h2>
-
 <h3>Scientist</h3>
-
-<p>
-Master of experiments and discovery.
-</p>
-
+<p>Master of experiments and discovery.</p>
 </div>
 
-<div
-class="character"
-onclick="selectCharacter('Genetic Engineer')">
-
+<div class="character" onclick="selectCharacter('Genetic Engineer')">
 <h2>🧬</h2>
-
 <h3>Genetic Engineer</h3>
-
-<p>
-Master of DNA and inheritance.
-</p>
-
+<p>Master of DNA and inheritance.</p>
 </div>
-<div
-class="character"
-onclick="selectCharacter('Anatomist')">
 
+<div class="character" onclick="selectCharacter('Anatomist')">
 <h2>🦴</h2>
-
 <h3>Anatomist</h3>
-
-<p>
-Expert of bones and body systems.
-</p>
-
-</div>
-
-<div
-class="character"
-onclick="selectCharacter('Neurobiologist')">
-
-<h2>⚡</h2>
-
-<h3>Neurobiologist</h3>
-
-<p>
-Master of neurons and brain power.
-</p>
-
-</div>
-<script>
-
-function selectCharacter(character){
-
-    localStorage.setItem(
-        "bioCharacter",
-        character
-    );
-
-    document.getElementById(
-        "chosenCharacter"
-    ).innerHTML =
-    "Selected: " + character;
-}
-    
-<h2>🧬 Cell Forest</h2>
-
-<div class="board">
-
-<div class="space">1</div>
-<div class="space">2</div>
-<div class="space">3</div>
-<div class="space">4</div>
-<div class="space">5</div>
-
-</div>
-
-</div>
-
-</script>
-
-</body>
-
-</html>
+<p>Expert of
