@@ -76,7 +76,9 @@ h1{
 <body>
 
 <h1>🧬 BIO BATTLE</h1>
-
+<h2 id="xpDisplay">
+⭐ XP: 0
+</h2>
 <div class="subtitle">
 Path of the Biologist
 </div>
@@ -150,7 +152,7 @@ onclick="question1()">
 </h2>
 
 <script>
-
+let xp = 0;
 function selectCharacter(character){
 
     localStorage.setItem(
@@ -173,9 +175,16 @@ function question1(){
       answer &&
       answer.toUpperCase() === "B"
     ){
-        alert(
-        "✅ Correct! +10 XP"
-        );
+       xp += 10;
+
+document.getElementById(
+    "xpDisplay"
+).innerHTML =
+"⭐ XP: " + xp;
+
+alert(
+"✅ Correct! +10 XP"
+);
     }
     else{
         alert(
