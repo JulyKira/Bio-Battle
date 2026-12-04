@@ -120,7 +120,10 @@ and become the Supreme Bio Overlord.
 
 <div class="board">
 
-<div class="space">1</div>
+<div class="space"
+onclick="question1()">
+1
+</div>
 <div class="space">2</div>
 <div class="space">3</div>
 <div class="space">4</div>
@@ -160,7 +163,26 @@ function selectCharacter(character){
     ).innerHTML =
     "Selected: " + character;
 }
+function question1(){
 
+    const answer = prompt(
+    "Question 1\n\nWhich sequence correctly orders levels of organization from simplest to most complex?\n\nA) Cell, organ, tissue, organ system\n\nB) Cell, tissue, organ, organ system\n\nC) Organ, tissue, cell, organ system\n\nD) Tissue, cell, organ system, organ"
+    );
+
+    if(
+      answer &&
+      answer.toUpperCase() === "B"
+    ){
+        alert(
+        "✅ Correct! +10 XP"
+        );
+    }
+    else{
+        alert(
+        "❌ Incorrect\n\nCorrect Answer: B"
+        );
+    }
+}
 </script>
 
 </body>
