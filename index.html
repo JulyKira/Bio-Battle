@@ -92,4 +92,44 @@ and become the Supreme Bio Overlord.
 <div class="character" onclick="selectCharacter('Anatomist')">
 <h2>🦴</h2>
 <h3>Anatomist</h3>
-<p>Expert of
+<p>Expert of bones and body systems.</p>
+</div>
+
+<div class="character" onclick="selectCharacter('Neurobiologist')">
+<h2>⚡</h2>
+<h3>Neurobiologist</h3>
+<p>Master of neurons and brain power.</p>
+</div>
+
+<h2 id="chosenCharacter"></h2>
+
+<h2>🧬 Cell Forest</h2>
+
+<div class="board">
+<div class="space">1</div>
+<div class="space">2</div>
+<div class="space">3</div>
+<div class="space">4</div>
+<div class="space">5</div>
+</div>
+
+<script>
+
+function selectCharacter(character){
+
+    localStorage.setItem(
+        "bioCharacter",
+        character
+    );
+
+    document.getElementById(
+        "chosenCharacter"
+    ).innerHTML =
+    "Selected: " + character;
+}
+
+</script>
+
+</body>
+
+</html>
