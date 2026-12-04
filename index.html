@@ -79,6 +79,9 @@ h1{
 <h2 id="xpDisplay">
 ⭐ XP: 0
 </h2>
+<h2 id="livesDisplay">
+❤️❤️❤️
+</h2>
 <div class="subtitle">
 Path of the Biologist
 </div>
@@ -153,6 +156,7 @@ onclick="question1()">
 
 <script>
 let xp = 0;
+let lives = 3;
 function selectCharacter(character){
 
     localStorage.setItem(
@@ -182,15 +186,27 @@ document.getElementById(
 ).innerHTML =
 "⭐ XP: " + xp;
 
-alert(
-"✅ Correct! +10 XP"
-);
-    }
-    else{
+else{
+
+    lives--;
+
+    document.getElementById(
+        "livesDisplay"
+    ).innerHTML =
+    "❤️".repeat(lives);
+
+    alert(
+    "❌ Incorrect\n\nCorrect Answer: B"
+    );
+
+    if(lives <= 0){
+
         alert(
-        "❌ Incorrect\n\nCorrect Answer: B"
+        "💀 GAME OVER"
         );
     }
+
+}
 }
 </script>
 
