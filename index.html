@@ -1,3 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+    background:#07111f;
+    color:white;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+.character{
+    background:rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:20px;
+    width:250px;
+    margin:20px auto;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.character:hover{
+    transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
 <body>
 
 <h1>🧬 BIO BATTLE</h1>
@@ -10,9 +42,19 @@ Path of the Biologist
 
 <div class="menu">
 
-<button onclick="selectCharacter('🔬 Scientist')">
-🔬 Scientist
-</button>
+<div
+class="character"
+onclick="selectCharacter('Scientist')">
+
+<h2>🔬</h2>
+
+<h3>Scientist</h3>
+
+<p>
+Master of experiments and discovery.
+</p>
+
+</div>
 
 <button onclick="selectCharacter('🧬 Genetic Engineer')">
 🧬 Genetic Engineer
@@ -42,19 +84,11 @@ function selectCharacter(character){
     document.getElementById(
         "chosenCharacter"
     ).innerHTML =
-    "Selected: " + character +
-    "<br><br>" +
-    "<button onclick='startGame()'>Start Adventure</button>";
-}
-
-function startGame(){
-
-    alert(
-      "Welcome to Bio Battle!"
-    );
-
+    "Selected: " + character;
 }
 
 </script>
 
 </body>
+
+</html>
