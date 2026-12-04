@@ -125,8 +125,7 @@ and become the Supreme Bio Overlord.
 
 <div class="board">
 
-<div class="space"
-onclick="question1()">
+<div class="space" onclick="question1()">
 1
 </div>
 <div class="space">2</div>
@@ -155,8 +154,11 @@ onclick="question1()">
 </h2>
 
 <script>
+<script>
+
 let xp = 0;
 let lives = 3;
+
 function selectCharacter(character){
 
     localStorage.setItem(
@@ -169,6 +171,7 @@ function selectCharacter(character){
     ).innerHTML =
     "Selected: " + character;
 }
+
 function question1(){
 
     const answer = prompt(
@@ -179,35 +182,38 @@ function question1(){
       answer &&
       answer.toUpperCase() === "B"
     ){
-       xp += 10;
 
-document.getElementById(
-    "xpDisplay"
-).innerHTML =
-"⭐ XP: " + xp;
+        xp += 10;
 
-else{
-
-    lives--;
-
-    document.getElementById(
-        "livesDisplay"
-    ).innerHTML =
-    "❤️".repeat(lives);
-
-    alert(
-    "❌ Incorrect\n\nCorrect Answer: B"
-    );
-
-    if(lives <= 0){
+        document.getElementById(
+            "xpDisplay"
+        ).innerHTML =
+        "⭐ XP: " + xp;
 
         alert(
-        "💀 GAME OVER"
+            "✅ Correct! +10 XP"
         );
     }
+    else{
 
+        lives--;
+
+        document.getElementById(
+            "livesDisplay"
+        ).innerHTML =
+        "❤️".repeat(lives);
+
+        alert(
+            "❌ Incorrect\n\nCorrect Answer: B"
+        );
+
+        if(lives <= 0){
+            alert("💀 GAME OVER");
+        }
+    }
 }
-}
+
+</script>
 </script>
 
 </body>
